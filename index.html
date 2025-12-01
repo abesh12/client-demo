@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Small Business Success Playbook | Dr. Greg</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['DM Sans', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brandBg: '#f7f7f7',      // main background
+                        brandBeige: '#e4d5c3',   // beige cards
+                        brandDark: '#141414',    // dark text
+                        brandGold: '#fbbf24',    // gold accent
+                    },
+                    boxShadow: {
+                        soft: '0 18px 45px rgba(15, 23, 42, 0.10)',
+                        card: '0 18px 40px rgba(0,0,0,0.14)',
+                    },
+                    borderRadius: {
+                        card: '1.4rem',
+                    }
+                },
+            },
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-brandBg text-brandDark antialiased">
+    <div class="min-h-screen flex flex-col">
+
+        <!-- HEADER -->
+        <header class="border-b border-neutral-200/80 bg-white/80 backdrop-blur-lg">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-2">
+                    <img src="dr-greg-logo.png" alt="Dr Greg Logo" class="w-8 h-8 object-contain" />
+                    <span class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium">
+
+                        Dr. Greg Consulting
+                    </span>
+                </div>
+                <nav class="hidden sm:flex items-center gap-6 text-xs font-medium text-neutral-500">
+
+                    <a href="#hero" class="hover:text-brandDark transition-colors">Overview</a>
+                    <a href="#highlights" class="hover:text-brandDark transition-colors">Highlights</a>
+                    <a href="#flow" class="hover:text-brandDark transition-colors">Flow</a>
+                    <a href="#call"
+                        class="px-3 py-1.5 rounded-full border border-neutral-300 hover:border-neutral-800 hover:bg-neutral-900 hover:text-white transition-all">
+                        Strategy Call
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="flex-1 pb-20">
+
+            <!-- HERO – CENTERED, STUDIO STYLE -->
+            <section id="hero" class="relative overflow-hidden">
+                <!-- soft background blobs -->
+                <div
+                    class="pointer-events-none absolute -top-10 left-10 w-40 h-40 rounded-full bg-brandBeige/60 blur-3xl opacity-70">
+                </div>
+                <div
+                    class="pointer-events-none absolute -bottom-20 right-0 w-64 h-64 rounded-full bg-brandGold/40 blur-3xl opacity-70">
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 pb-16 text-center relative">
+                    <div
+                        class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white/60 px-3 py-1 text-[11px] text-neutral-500 mb-5">
+                        <!-- EDIT -->
+                        <span class="w-2 h-2 rounded-full bg-brandGold"></span>
+                        Free playbook for service providers
+                    </div>
+
+                    <!-- MAIN HEADING – EDIT HERE -->
+                    <h1
+                        class="font-display text-4xl sm:text-[3.1rem] lg:text-[3.4rem] leading-[1.05] tracking-tight mb-4">
+                        Get Next-Level Business Growth With Direct Coaching From<br class="hidden sm:block" />
+                        Dr. Greg Pursley.
+                    </h1>
+
+                    <!-- SUBTEXT – EDIT HERE -->
+                    <p class="text-sm sm:text-base text-neutral-600 max-w-2xl mx-auto mb-8">
+                        Book an action plan call with Dr Greg
+                        and receive $6000 of additional bonuses just for showing up!
+                    </p>
+
+                    <!-- CTA + CHIPS -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 mb-6">
+                        <a href="#highlights"
+                            class="inline-flex items-center gap-2 rounded-full bg-brandDark text-white text-xs sm:text-sm font-medium px-5 py-2.5 shadow-soft hover:-translate-y-0.5 hover:shadow-card transition-all">
+
+                            Scroll through the key sections
+                            <span
+                                class="inline-flex w-5 h-5 rounded-full bg-brandGold text-[10px] items-center justify-center text-brandDark font-semibold">
+                                ↓
+                            </span>
+                        </a>
+
+                        <button type="button"
+                            onclick="document.getElementById('call').scrollIntoView({behavior:'smooth'})"
+                            class="text-[11px] sm:text-xs text-neutral-600 hover:text-brandDark font-medium underline underline-offset-[5px] decoration-neutral-300">
+
+                            Jump straight to the strategy call concept
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 text-[11px] text-neutral-500 mt-4">
+
+                        <span class="px-3 py-1 rounded-full border border-neutral-200 bg-white/70">Service
+                            providers</span>
+                        <span class="px-3 py-1 rounded-full border border-neutral-200 bg-white/70">Playbook
+                            download</span>
+                        <span class="px-3 py-1 rounded-full border border-neutral-200 bg-white/70">Clean, advisory
+                            tone</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HORIZONTAL HIGHLIGHTS STRIP -->
+            <section id="highlights" class="border-y border-neutral-200/80 bg-white/80">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+                    <div class="flex items-baseline justify-between gap-6 mb-5">
+                        <div>
+                            <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+
+                                Highlights
+                            </p>
+                            <h2 class="font-display text-xl sm:text-2xl leading-tight">
+
+                                What you get If Accepted Into The Program
+                            </h2>
+                        </div>
+                        <p class="hidden md:block text-[11px] text-neutral-600 max-w-xs">
+
+                            Overview of what we offer.
+                        </p>
+                    </div>
+
+                    <!-- horizontal scroll strip -->
+                    <div class="relative">
+                        <div
+                            class="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-thin scrollbar-thumb-neutral-300 scrollbar-track-transparent">
+                            <!-- CARD 1 -->
+                            <article
+                                class="tilt-card snap-start min-w-[260px] sm:min-w-[320px] rounded-card bg-brandBeige shadow-card border border-neutral-200/80 p-5 cursor-pointer relative overflow-hidden">
+                                <div class="flex items-center justify-between mb-6 text-[11px] text-neutral-700">
+                                    <span
+                                        class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Hero</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Above the
+                                        fold</span>
+                                </div>
+                                <h3 class="font-display text-lg leading-snug mb-2">
+
+                                    1-on-1 Coaching
+                                </h3>
+                                <p class="text-xs text-neutral-700">
+
+                                    1-on-1 calls with Dr. Greg Pursley, who has added multiple seven figures to his
+                                    business and other CEO's businesses.
+                                </p>
+                                <!-- floating label -->
+                                <div
+                                    class="pointer-events-none absolute -bottom-8 right-4 w-20 h-20 rounded-full bg-white/80 border border-neutral-300 flex items-center justify-center text-[11px] text-neutral-500 icon-float">
+                                    Top
+                                </div>
+                            </article>
+
+                            <!-- CARD 2 -->
+                            <article
+                                class="tilt-card snap-start min-w-[260px] sm:min-w-[320px] rounded-card bg-brandBeige shadow-card border border-neutral-200/80 p-5 cursor-pointer relative overflow-hidden">
+                                <div class="flex items-center justify-between mb-6 text-[11px] text-neutral-700">
+                                    <span
+                                        class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Context</span>
+                                    <span
+                                        class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Problems</span>
+                                </div>
+                                <h3 class="font-display text-lg leading-snug mb-2">
+
+                                    Weekly Action Plans
+                                </h3>
+                                <p class="text-xs text-neutral-700">
+
+                                    A lot of "coaching" out there is simply motivational-based and doesn't help you get
+                                    anywhere. I give you actionable advice and weekly action plans.
+                                </p>
+                                <div
+                                    class="pointer-events-none absolute -bottom-8 right-4 w-20 h-20 rounded-full bg-white/80 border border-neutral-300 flex items-center justify-center text-[11px] text-neutral-500 icon-float">
+                                    Middle
+                                </div>
+                            </article>
+
+                            <!-- CARD 3 -->
+                            <article
+                                class="tilt-card snap-start min-w-[260px] sm:min-w-[320px] rounded-card bg-brandBeige shadow-card border border-neutral-200/80 p-5 cursor-pointer relative overflow-hidden">
+                                <div class="flex items-center justify-between mb-6 text-[11px] text-neutral-700">
+                                    <span
+                                        class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Proof</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-white/70 border border-white/80">Next
+                                        step</span>
+                                </div>
+                                <h3 class="font-display text-lg leading-snug mb-2">
+
+                                    My Circle Of 7-8 Figure Entrepreneurs
+                                </h3>
+                                <p class="text-xs text-neutral-700">
+
+                                    You'll get access to people I work alongside with and others I personally consult
+                                    when you join this program
+                                </p>
+                                <div
+                                    class="pointer-events-none absolute -bottom-8 right-4 w-20 h-20 rounded-full bg-white/80 border border-neutral-300 flex items-center justify-center text-[11px] text-neutral-500 icon-float">
+                                    Call
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ASYMMETRIC EDITORIAL SECTION: OFFER + STRUCTURE -->
+            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+                <div class="grid lg:grid-cols-[1.2fr,0.9fr] gap-8 items-start">
+                    <!-- TALL CARD LEFT -->
+                    <article class="rounded-3xl border border-neutral-200 bg-white/90 shadow-soft p-7 lg:p-8">
+                        <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-3">
+                            <!-- EDIT -->
+                            Offer
+                        </p>
+                        <h2 class="font-display text-2xl sm:text-3xl leading-tight mb-4">
+                            <!-- EDIT -->
+                            <b>Book a Call!</b>
+                        </h2>
+                        <p class="text-sm text-neutral-600 mb-6">
+                            <!-- EDIT -->
+                            Requirements:<br>
+                            Requirement 1 - Have some sort of sales coming into your business<br>
+                            Requirement 2 - Have the desire to grow your business<br>
+                            Requirement 3 - Be ready to implement the advice I give you
+                        </p>
+
+                        <div class="grid sm:grid-cols-2 gap-4 text-xs text-neutral-700">
+                            <div class="space-y-2">
+                                <p class="font-semibold text-neutral-800 text-[13px]">
+                                    <!-- EDIT -->
+                                    Who it’s for
+                                </p>
+                                <p>
+                                    <!-- EDIT -->
+                                    Owners of service-based businesses who are tired of guessing what to do next and
+                                    want a grounded, strategic view of growth.
+                                </p>
+                            </div>
+                            <div class="space-y-2">
+                                <p class="font-semibold text-neutral-800 text-[13px]">
+                                    <!-- EDIT -->
+                                    What it covers
+                                </p>
+                                <p>
+                                    <!-- EDIT -->
+                                    Positioning, client flow, basic systems, and a realistic way to increase revenue
+                                    without doubling your hours.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- STACKED CARDS RIGHT -->
+                    <div class="space-y-4">
+                        <article class="rounded-3xl border border-neutral-200 bg-white/90 shadow-soft p-6">
+                            <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+                                <!-- EDIT -->
+                                Structure
+                            </p>
+                            <p class="text-sm font-medium mb-1">
+                                <!-- EDIT -->
+                                Yet to be added.
+                            </p>
+                            <p class="text-xs text-neutral-700">
+                                <!-- EDIT -->
+                                Para to be added in the future.
+                            </p>
+                        </article>
+
+                        <article class="rounded-3xl border border-dashed border-neutral-300 bg-brandBg shadow-soft p-6">
+                            <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+                                <!-- EDIT -->
+                                Extra Section:
+                            </p>
+                            <p class="text-xs text-neutral-700">
+                                <!-- EDIT -->
+                                All copy on this page is placeholder. We can swap in Dr. Greg’s exact messaging section
+                                by section—headlines, subheads, bullets, and testimonials—without changing the layout.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FLOW / TIMELINE SECTION -->
+            <section id="flow" class="border-y border-neutral-200/80 bg-white/90">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-8 mb-10">
+                        <div>
+                            <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+                                <!-- EDIT -->
+                                Flow
+                            </p>
+                            <h2 class="font-display text-2xl sm:text-3xl leading-tight">
+                                <!-- EDIT -->
+                                What are the things which can be expected from the appointment:
+                            </h2>
+                        </div>
+                        <p class="text-xs sm:text-sm text-neutral-600 max-w-sm">
+                            <!-- EDIT -->
+                            Gives you a short crisp overview of what can be expected under the guidance of Dr. Gregly.
+                        </p>
+                    </div>
+
+                    <div class="relative">
+                        <!-- vertical line -->
+                        <div class="absolute left-4 sm:left-6 top-0 bottom-0 border-l border-neutral-200"></div>
+
+                        <ol class="space-y-8">
+                            <!-- STEP 1 -->
+                            <li class="relative pl-10 sm:pl-14">
+                                <div
+                                    class="absolute left-1.5 sm:left-[17px] mt-1 w-4 h-4 rounded-full bg-white border border-neutral-300 flex items-center justify-center">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandGold"></span>
+                                </div>
+                                <h3 class="text-sm font-semibold mb-1">
+                                    <!-- EDIT -->
+                                    1. 30 min interaction
+                                </h3>
+                                <p class="text-xs text-neutral-600">
+                                    <!-- EDIT -->
+                                    <!-- The headline and subheadline explain the offer. A single primary button anchors the
+                                    action: download the playbook. -->
+                                </p>
+                            </li>
+
+                            <!-- STEP 2 -->
+                            <li class="relative pl-10 sm:pl-14">
+                                <div
+                                    class="absolute left-1.5 sm:left-[17px] mt-1 w-4 h-4 rounded-full bg-white border border-neutral-300 flex items-center justify-center">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandGold"></span>
+                                </div>
+                                <h3 class="text-sm font-semibold mb-1">
+                                    <!-- EDIT -->
+                                    2.Web conferencing details provided upon confirmation.
+                                </h3>
+                                <p class="text-xs text-neutral-600">
+                                    <!-- EDIT -->
+                                    <!-- A short section names the realities of running a small service business:
+                                    inconsistent clients, no clear plan, too much guesswork. -->
+                                </p>
+                            </li>
+
+                            <!-- STEP 3 -->
+                            <li class="relative pl-10 sm:pl-14">
+                                <div
+                                    class="absolute left-1.5 sm:left-[17px] mt-1 w-4 h-4 rounded-full bg-white border border-neutral-300 flex items-center justify-center">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandGold"></span>
+                                </div>
+                                <h3 class="text-sm font-semibold mb-1">
+                                    <!-- EDIT -->
+                                    3. This call is for you and Dr. Greg Pursley to assess your current business and
+                                    find the limitations in order to create an action plan for growth and profitability
+                                </h3>
+                                <p class="text-xs text-neutral-600">
+                                    <!-- EDIT -->
+                                    <!-- Bulleted, skimmable benefits show exactly what a reader will walk away
+                                    with—frameworks, examples, and prompts. -->
+                                </p>
+                            </li>
+
+                            <!-- STEP 4 -->
+                            <li class="relative pl-10 sm:pl-14">
+                                <div
+                                    class="absolute left-1.5 sm:left-[17px] mt-1 w-4 h-4 rounded-full bg-white border border-neutral-300 flex items-center justify-center">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandGold"></span>
+                                </div>
+                                <h3 class="text-sm font-semibold mb-1">
+                                    <!-- EDIT -->
+                                    4. Timezone to be added.
+                                </h3>
+                                <p class="text-xs text-neutral-600">
+                                    <!-- EDIT -->
+                                    <!-- Real client outcomes—like revenue growth or clearer focus—are positioned as
+                                    examples, not guarantees. -->
+                                </p>
+                            </li>
+
+                            <!-- STEP 5 -->
+                            <li class="relative pl-10 sm:pl-14">
+                                <div
+                                    class="absolute left-1.5 sm:left-[17px] mt-1 w-4 h-4 rounded-full bg-white border border-neutral-300 flex items-center justify-center">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandGold"></span>
+                                </div>
+                                <h3 class="text-sm font-semibold mb-1">
+                                    <!-- EDIT -->
+                                    <!-- 5. Strategy call invitation. -->
+                                </h3>
+                                <p class="text-xs text-neutral-600">
+                                    <!-- EDIT -->
+                                    <!-- Finally, a quiet invitation to book a strategy call—clearly framed as optional and
+                                    advisory, not pushy. -->
+                                </p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- POLAROID-STYLE TESTIMONIALS -->
+            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+                <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-8">
+                    <div>
+                        <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+                            <!-- EDIT -->
+                            Results snapshots
+                        </p>
+                        <h2 class="font-display text-2xl sm:text-3xl leading-tight">
+                            <!-- EDIT -->
+                            Testimonials presented like calm, credible snapshots.
+                        </h2>
+                    </div>
+                    <p class="text-[11px] sm:text-xs text-neutral-600 max-w-sm">
+                        <!-- EDIT -->
+                        This are demo reviews, real ones to be added later.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- CARD 1 -->
+                    <article
+                        class="polaroid rotate-[-2.5deg] hover:rotate-0 transition-transform duration-200 rounded-2xl bg-white border border-neutral-200 shadow-card p-5">
+                        <p class="text-[11px] tracking-[0.16em] uppercase text-neutral-500 mb-1">
+                            <!-- EDIT -->
+                            Jorge · Agency owner
+                        </p>
+                        <p class="text-sm font-medium mb-2">
+                            <!-- EDIT -->
+                            “More focus, more consistency, less chaos.”
+                        </p>
+                        <p class="text-xs text-neutral-600">
+                            <!-- EDIT -->
+                            Applying the playbook gave him a weekly rhythm for growth—no more starting over every Monday
+                            with a new idea.
+                        </p>
+                    </article>
+
+                    <!-- CARD 2 -->
+                    <article
+                        class="polaroid rotate-[1.8deg] hover:rotate-0 transition-transform duration-200 rounded-2xl bg-white border border-neutral-200 shadow-card p-5">
+                        <p class="text-[11px] tracking-[0.16em] uppercase text-neutral-500 mb-1">
+                            <!-- EDIT -->
+                            Kharlo · Consulting firm
+                        </p>
+                        <p class="text-sm font-medium mb-2">
+                            <!-- EDIT -->
+                            “Roughly $250,000 in additional revenue.”
+                        </p>
+                        <p class="text-xs text-neutral-600">
+                            <!-- EDIT -->
+                            With clearer positioning and a cleaner offer, his team could focus on the right
+                            conversations—and close them.
+                        </p>
+                    </article>
+
+                    <!-- CARD 3 -->
+                    <article
+                        class="polaroid rotate-[3deg] hover:rotate-0 transition-transform duration-200 rounded-2xl bg-white border border-neutral-200 shadow-card p-5">
+                        <p class="text-[11px] tracking-[0.16em] uppercase text-neutral-500 mb-1">
+                            <!-- EDIT -->
+                            Service business
+                        </p>
+                        <p class="text-sm font-medium mb-2">
+                            <!-- EDIT -->
+                            “Best sales month we’ve ever had.”
+                        </p>
+                        <p class="text-xs text-neutral-600">
+                            <!-- EDIT -->
+                            A few deliberate changes, applied consistently, made their existing marketing suddenly much
+                            more effective.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- BOTTOM CTA DRAWER / STRATEGY CALL -->
+            <section id="call" class="relative">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-4">
+                    <div class="sticky bottom-4">
+                        <div
+                            class="rounded-[2rem] border border-neutral-200 bg-white shadow-card px-6 sm:px-8 py-6 sm:py-7 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+                            <div>
+                                <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-500 font-medium mb-2">
+                                    <!-- EDIT -->
+                                    Summary
+                                </p>
+                                <h2 class="font-display text-xl sm:text-2xl leading-tight mb-2">
+                                    <!-- EDIT -->
+                                    After the playbook, a quiet invitation—not a hard sell.
+                                </h2>
+                                <p class="text-xs sm:text-sm text-neutral-600 max-w-xl">
+                                    <!-- EDIT -->
+                                    As we come to the final section of the page on what happens on a strategy call with
+                                    Dr.
+                                    Greg,
+                                    stay asssured that its gonna be great learning experience with smooth results.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-col items-start gap-3 md:items-end">
+                                <button
+                                    class="inline-flex items-center gap-2 rounded-full bg-brandDark text-white text-xs sm:text-sm font-medium px-5 py-2.5 shadow-soft hover:-translate-y-0.5 hover:shadow-card transition-all">
+                                    <!-- EDIT -->
+                                    Appoint a meeting
+                                    <span
+                                        class="inline-flex w-5 h-5 rounded-full bg-brandGold text-[10px] items-center justify-center text-brandDark font-semibold">
+                                        →
+                                    </span>
+                                </button>
+                                <p class="text-[11px] text-neutral-500 max-w-xs text-left md:text-right">
+                                    <!-- EDIT -->
+                                    In the real build, this button would link to a calendar or application form.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="border-t border-neutral-200 bg-white/90 mt-8">
+            <div
+                class="max-w-6xl mx-auto px-4 sm:px-6 py-6 text-[11px] text-neutral-500 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                    <img src="dr-greg-logo.png" alt="Dr Greg Logo" class="w-6 h-6 object-contain" />
+                    <span>© 2025 Dr. Greg Consulting. All rights reserved.</span>
+                </div>
+                <p class="max-w-md">
+                    <!-- EDIT -->
+                    Any examples of business outcomes are illustrative only and not guaranteed. Results depend on your
+                    own implementation and circumstances.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JS INTERACTIONS -->
+    <script>
+        // tilt effect for highlight cards
+        document.querySelectorAll('.tilt-card').forEach((card) => {
+            const icon = card.querySelector('.icon-float');
+
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                const rotateX = ((y - rect.height / 2) / rect.height) * -6;
+                const rotateY = ((x - rect.width / 2) / rect.width) * 6;
+
+                card.style.transform = `translateY(-4px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                card.style.transition = 'transform 70ms ease-out';
+
+                if (icon) {
+                    const offsetX = ((x - rect.width / 2) / rect.width) * 10;
+                    const offsetY = ((y - rect.height / 2) / rect.height) * 10;
+                    icon.style.transform = `translate(${offsetX}px, ${offsetY}px)`;
+                }
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0) rotateX(0) rotateY(0)';
+                card.style.transition = 'transform 150ms ease-out';
+                if (icon) icon.style.transform = 'translate(0,0)';
+            });
+        });
+
+        // subtle hover pulse for polaroid cards
+        document.querySelectorAll('.polaroid').forEach((card) => {
+            card.addEventListener('mouseenter', () => {
+                card.classList.add('shadow-card');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('shadow-card');
+            });
+        });
+    </script>
+</body>
+
+</html>
